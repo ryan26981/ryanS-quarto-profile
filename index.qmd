@@ -18,7 +18,7 @@ This portfolio demonstrates how Quarto can seamlessly integrate Python code and 
 
 ## What is Matplotlib?
 
-**Matplotlib** is a widely used Python library for creating static, animated, and interactive visualizations. Originally created by John D. Hunter and released in 2003, it has become the de facto standard for plotting in the scientific Python ecosystem. Matplotlib gives you fine-grained control over every aspect of a figure—axes, labels, colors, legends, and more—so you can produce publication-quality charts, plots, and graphs. It works well with NumPy for numerical data and integrates with Jupyter, Quarto, and other tools for embedding figures in documents and notebooks.
+Matplotlib is a widely used Python library for creating static, animated, and interactive visualizations. Originally created by John D. Hunter and released in 2003, it has become the de facto standard for plotting in the scientific Python ecosystem. Matplotlib gives you fine-grained control over every aspect of a figure—axes, labels, colors, legends, and more—so you can produce publication-quality charts, plots, and graphs. It works well with NumPy for numerical data and integrates with Jupyter, Quarto, and other tools for embedding figures in documents and notebooks.
 
 ## Simple Line Chart
 
